@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home page | Geeks </title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.css" rel="stylesheet">
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container-fluid">
+      <!--logo-->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="/assets/images/computer_geeks.png" alt="logo" width="90" height="50" class="me-2" />
+      </a>
+
+      <!--Toggler for mobile-->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!--Navbar menu-->
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <!--left menu-->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <!--Browse-->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="browserDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Browse</a>
+
+            <ul class="dropdown-menu" aria-labelledby="browseDropdown">
+              <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Web Development</a></li>
+              <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Design</a></li>
+              <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Mobile App</a></li>
+              <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">IT Software</a></li>
+              <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Marketing</a></li>
+              <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Music</a></li>
+              <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Life Style</a></li>
+              <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Business</a></li>
+              <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Photography</a></li>
+            </ul>
+          </li>
+
+          <!--Landing-->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="landingsDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Landings</a>
+            <ul class="dropdown-menu" aria-labelledby="landingsDropdown">
+              <li><a href="/pages/landings/landing-courses.html" class="dropdown-item">Courses</a></li>
+              <li><a href="/pages/landings/course-lead.html" class="dropdown-item">Lead Course</a></li>
+              <li><a href="/pages/landings/request-access.html" class="dropdown-item">Request Course</a></li>
+              <li><a href="/pages/landings/landing-sass.html" class="dropdown-item">Saas</a></li>
+            </ul>
+          </li>
+
+          <!--Pages-->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Pages </a>
+            <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+              <li><a href="/pages/course-path.html" class="dropdown-item">Courses</a></li>
+              <li><a href="/pages/course-single.html" class="dropdown-item">Paths</a></li>
+              <li><a href="/pages/blog.html" class="dropdown-item">Blog</a></li>
+              <li><a href="/pages/career.html" class="dropdown-item">Career</a></li>
+              <li><a href="/pages/coming-soon.html" class="dropdown-item">Specialty</a></li>
+              <li><a href="/pages/about.html" class="dropdown-item">About</a></li>
+              <li><a href="/pages/help-center.html" class="dropdown-item">Help Center</a></li>
+              <li><a href="/pages/pricing.html" class="dropdown-item">Pricing</a></li>
+              <li><a href="/pages/compare-plan.html" class="dropdown-item">Compare</a></li>
+              <li><a href="/pages/contact.html" class="dropdown-item">Contact</a></li>
+            </ul>
+          </li>
+
+          <!--Accounts-->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="accountsDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Accounts</a>
+            <ul class="dropdown-menu" aria-labelledby="accountsDropdown">
+              <li><a href="/pages/instructor/dashboard-instructor.html" class="dropdown-item">Instructors</a></li>
+              <li><a href="/pages/student/dashboard-student.html" class="dropdown-item">Student</a></li>
+              <li><a href="/pages/Admin/Admin-Dashboard/overview_dashboard.html" class="dropdown-item">Admin</a></li>
+              <li><a href="/pages/sign-in.html" class="dropdown-item">Sign In</a></li>
+              <li><a href="/pages/sign-up.html" class="dropdown-item">Sign Out</a></li>
+              <li><a href="/pages/forget-password.html" class="dropdown-item">Forgot Password</a></li>
+              <li><a href="/pages/edit-profile.html" class="dropdown-item">Edit Profile</a></li>
+              <li><a href="/pages/student/account_setting/security.html" class="dropdown-item">Security</a></li>
+              <li><a href="/pages/student/account_setting/social-profile.html" class="dropdown-item">Social Profile</a></li>
+              <li><a href="/pages/student/account_setting/notifications.html" class="dropdown-item">Notification</a></li>
+              <li><a href="/pages/student/account_setting/profile-privacy.html" class="dropdown-item">Privacy Settings</a></li>
+              <li><a href="/pages/student/account_setting/delete-profile.html" class="dropdown-item">Delete Profile</a></li>
+              <li><a href="/pages/student/account_setting/linked-accounts.html" class="dropdown-item">Linked Accounts</a></li>
+            </ul>
+          </li>
+
+          <!--...-->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="moreDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">...</a>
+            <ul class="dropdown-menu" aria-labelledby="moreDropdown">
+              <li>
+                <a class="dropdown-item" href="#documentation">
+                  Documentations
+                  <p>Browse the all documentations</p>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="log">
+                  Changelog V1.04
+                  <p>See what's new</p>
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+        <!--Right side : search, notification, profile-->
+                <!-- Search form -->
+                <form class="d-flex me-5" action="/search" method="GET">
+                    <input class="form-control me-2 bg-light" type="search" placeholder="Search Something..."
+                        aria-label="Search" name="query" />
+                    <button class="btn btn-primary" type="submit"><i data-feather="search"></i></button>
+                </form>
+                      <div class="ms-auto d-flex align-items-center order-lg-3">
+          <div class="d-flex gap-2 align-items-center">
+            <a href="/pages/sign-in.html" class="btn btn-dark fw-bold">Sign In</a>
+            <a href="/pages/sign-up.html" class="btn btn-primary d-none d-md-block fw-bold">Join Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!--Page Content-->
+  <div class="bg-primary">
+    <div class="container">
+      <div class="row align-items-center g-0">
+        <div class="col-xl-5 col-lg-6 col-md-12">
+          <div class="py-5 py-lg-0">
+            <h1 class="text-white display-4 font-weight-bold">
+              Welcome to Geeks UI Learning Application
+            </h1>
+            <p class="text-white-50 mb-4 lead">
+              Hand-picked Instructor and expertly crafted course, designed for the modern students and entrapreneur
+            </p>
+            <a href="/pages/course-path.html" class="btn btn-success">Browser Courses</a>
+            <a href="/pages/sign-in.html" class="btn btn-dark">Are You Instructor? </a></p>
+          </div>
+        </div>
+        <div class="col-xl-7 col-lg-6 col-md-12 text-lg-right text-center">
+          <img src="/assets/images/hero-img.png" alt="" class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features Section -->
+  <div class="container my-3">
+    <div class="row">
+      <!-- Feature 1 -->
+      <div class="col-xl-4 col-lg-4 col-md-6 mb-lg-0 mb-4">
+        <div class="d-flex align-items-center">
+          <span class="icon-shape icon-lg bg-light-warning rounded-circle text-center text-dark-warning font-size-md">
+            <i data-feather="video"></i> <!-- feather icon -->
+          </span>
+          <div class="ms-3"> <!-- Ganti 'ml-3' (Bootstrap 4) dengan 'ms-3' (Bootstrap 5) -->
+            <h4 class="mb-0 font-weight-semi-bold">30,000 Online Courses</h4>
+            <p class="mb-0">Enjoy a variety of fresh topics</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="col-xl-4 col-lg-4 col-md-6 mb-lg-0 mb-4">
+        <div class="d-flex align-items-center">
+          <span class="icon-shape icon-lg bg-light-warning rounded-circle text-center text-dark-warning font-size-md">
+            <i data-feather="users"></i> <!-- feather icon -->
+          </span>
+          <div class="ms-3">
+            <h4 class="mb-0 font-weight-semi-bold">Expert Instruction</h4>
+            <p class="mb-0">Find the right instructor for you</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="col-xl-4 col-lg-4 col-md-12">
+        <!-- Perbaikan class dari 'col-x1-4' ke 'col-xl-4' -->
+        <div class="d-flex align-items-center">
+          <span class="icon-shape icon-lg bg-light-warning rounded-circle text-center text-dark-warning font-size-md">
+            <i data-feather="clock"></i> <!-- feather icon -->
+          </span>
+          <div class="ms-3">
+            <h4 class="mb-0 font-weight-semi-bold">Lifetime Access</h4>
+            <p class="mb-0">Learn on your schedule</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="border-bottom pb-2 mb-3"></div>
+  <!--Content-->
+  <!-- Recommended Section -->
+  <div class="container my-5">
+    <h3 class="mb-4">Recommended to you</h3>
+    <div class="d-flex align-items-center position-relative">
+      <!-- Left Arrow -->
+      <div class="me-2">
+        <button id="scrollLeft" class="btn btn-outline-secondary">
+          <i data-feather="chevron-left"></i>
+        </button>
+      </div>
+
+      <!-- Card Container -->
+      <div id="recommendedCarousel" class="d-flex overflow-auto w-100 gap-3">
+        <!-- Box Template -->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-python.jpg" class="card-img-top" alt="Python Course">
+          <div class="card-body">
+            <h6 class="card-title">The Python Course: build web application</h6>
+            <p class="text-muted mb-1">2h 30m · Intermediate</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (13,245)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-4.jpg" alt="Claire Robertson" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Claire Robertson</small>
+              </div>
+              <div>
+                <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                  title="Add to bookmark"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-graphql.jpg" class="card-img-top" alt="GraphQL Course">
+          <div class="card-body">
+            <h6 class="card-title">GraphQL: introduction to GraphQL for beginners</h6>
+            <p class="text-muted mb-1">2h 46m · Advanced</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (9,300)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-2.jpg" alt="Ted Hawkins" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Ted Hawkins</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-angular.jpg" class="card-img-top" alt="Angular Course">
+          <div class="card-body">
+            <h6 class="card-title">Angular - The Complete Guide For Beginner</h6>
+            <p class="text-muted mb-1">1h 36m · Beginner</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (8,890)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-3.jpg" alt="Juanita Bell" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Juanita Bell</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4-->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-python.jpg" class="card-img-top" alt="Python Course">
+          <div class="card-body">
+            <h6 class="card-title">The Python Course: build web application</h6>
+            <p class="text-muted mb-1">2h 30m · Intermediate</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (13,245)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-4.jpg" alt="Claire Robertson" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Claire Robertson</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-angular.jpg" class="card-img-top" alt="Angular Course">
+          <div class="card-body">
+            <h6 class="card-title">Angular - The Complete Guide For Beginner</h6>
+            <p class="text-muted mb-1">1h 36m · Beginner</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (8,890)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-3.jpg" alt="Juanita Bell" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Juanita Bell</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Arrow -->
+      <div class="ms-2">
+        <button id="scrollRight" class="btn btn-outline-secondary">
+          <i data-feather="chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!--Most Popular-->
+  <div class="container my-5">
+    <h3 class="mb-4">Most Popular</h3>
+    <div class="d-flex align-items-center position-relative">
+      <!--left arrow-->
+      <div class="me-2">
+        <button id="popularScrollLeft" class="btn btn-outline-secondary">
+          <i data-feather="chevron-left"></i>
+        </button>
+      </div>
+
+      <!--Card Container Most Popular-->
+      <div id="popularCarousel" class="d-flex overflow-auto w-100 gap-3">
+        <!--Box template-->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-gatsby.jpg" class="card-img-top" alt="gatsby course">
+          <div class="card-body">
+            <h6 class="card-title">Gatsby JS: build blog with GraphQL and React</h6>
+            <p class="text-muted mb-1">2h 30m · Intermediate</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong>(13,245)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-5.jpg" alt="Claire Robertson" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Claire Robertson</small>
+              </div>
+              <div>
+                <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                  title="Add to bookmark"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--Card 2-->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-javascript.jpg" class="card-img-top" alt="javascript">
+          <div class="card-body">
+            <h6 class="card-title">Getting Started with JavaScript</h6>
+            <p>2h 46m · Advanced</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (9,300)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items">
+                <img src="/assets/images/avatar-6.jpg" alt="Ted Hawkins" class="rounded-circle me-2" weight="30"
+                  height="30">
+                <small>Ted Hawkins</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!--Card 3-->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-css.jpg" class="card-img-top" alt="css course">
+          <div class="card-body">
+            <h6 class="card-title">CSS: ultimate CSS course from beginner to advanced</h6>
+            <p class="text-muted mb-1">1h 30m Beginner </p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong>(17,000)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-3.jpg" alt="Juanita Bell" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Juanita Bell</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!--Card 4-->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-wordpress.jpg" class="card-img-top" alt="css course">
+          <div class="card-body">
+            <h6 class="card-title">Wordpress: complete WordPress theme & plugin development</h6>
+            <p class="text-muted mb-1">2h 30m Intermediate </p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (16,500)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-1.jpg" alt="Claire Robertson" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Claire Robertson</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!--Card 5-->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-javascript.jpg" class="card-img-top" alt="javascript">
+          <div class="card-body">
+            <h6 class="card-title">Getting Started with JavaScript</h6>
+            <p>2h 46m · Advanced</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (9,300)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items">
+                <img src="/assets/images/avatar-6.jpg" alt="Ted Hawkins" class="rounded-circle me-2" weight="30"
+                  height="30">
+                <small>Ted Hawkins</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!--Card 6-->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-css.jpg" class="card-img-top" alt="css course">
+          <div class="card-body">
+            <h6 class="card-title">CSS: ultimate CSS course from beginner to advanced</h6>
+            <p class="text-muted mb-1">1h 30m Beginner </p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong>(17,000)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-3.jpg" alt="Juanita Bell" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Juanita Bell</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!--Card 7-->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-wordpress.jpg" class="card-img-top" alt="css course">
+          <div class="card-body">
+            <h6 class="card-title">Wordpress: complete WordPress theme & plugin development</h6>
+            <p class="text-muted mb-1">2h 30m Intermediate </p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (16,500)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-1.jpg" alt="Claire Robertson" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Claire Robertson</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Arrow -->
+      <div class="ms-2">
+        <button id="popularScrollRight" class="btn btn-outline-secondary">
+          <i data-feather="chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!--Trending-->
+
+  <div class="container my-5">
+    <h3 class="mb-4">Trending</h3>
+    <div class="d-flex align-items-center position-relative">
+      <!-- Left Arrow -->
+      <div class="me-2">
+        <button id="trendingScrollLeft" class="btn btn-outline-secondary">
+          <i data-feather="chevron-left"></i>
+        </button>
+      </div>
+
+      <!-- Card Container -->
+      <div id="trendingCarousel" class="d-flex overflow-auto w-100 gap-3">
+        <!-- Box Template -->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-python.jpg" class="card-img-top" alt="Python Course">
+          <div class="card-body">
+            <h6 class="card-title">The Python Course: build web application</h6>
+            <p class="text-muted mb-1">2h 30m · Intermediate</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (13,245)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-4.jpg" alt="Claire Robertson" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Claire Robertson</small>
+              </div>
+              <div>
+                <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                  title="Add to bookmark"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-graphql.jpg" class="card-img-top" alt="GraphQL Course">
+          <div class="card-body">
+            <h6 class="card-title">GraphQL: introduction to GraphQL for beginners</h6>
+            <p class="text-muted mb-1">2h 46m · Advanced</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (9,300)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-2.jpg" alt="Ted Hawkins" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Ted Hawkins</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-angular.jpg" class="card-img-top" alt="Angular Course">
+          <div class="card-body">
+            <h6 class="card-title">Angular - The Complete Guide For Beginner</h6>
+            <p class="text-muted mb-1">1h 36m · Beginner</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (8,890)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-3.jpg" alt="Juanita Bell" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Juanita Bell</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-python.jpg" class="card-img-top" alt="Python Course">
+          <div class="card-body">
+            <h6 class="card-title">The Python Course: build web application</h6>
+            <p class="text-muted mb-1">2h 30m · Intermediate</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (13,245)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-4.jpg" alt="Claire Robertson" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Claire Robertson</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5-->
+        <div class="card" style="min-width: 300px;">
+          <img src="/assets/images/course-angular.jpg" class="card-img-top" alt="Angular Course">
+          <div class="card-body">
+            <h6 class="card-title">Angular - The Complete Guide For Beginner</h6>
+            <p class="text-muted mb-1">1h 36m · Beginner</p>
+            <p class="mb-1">
+              <i data-feather="star" class="text-warning"></i>
+              <strong>4.5</strong> (8,890)
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="d-flex align-items-center">
+                <img src="/assets/images/avatar-3.jpg" alt="Juanita Bell" class="rounded-circle me-2" width="30"
+                  height="30">
+                <small>Juanita Bell</small>
+              </div>
+              <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Add to bookmark"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Arrow -->
+      <div class="ms-2">
+        <button id="trendingScrollRight" class="btn btn-outline-secondary">
+          <i data-feather="chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+  <footer class="bg-light py-3 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div class="mb-2 mb-md-0 text-muted">
+        © 2025 Create: Fathan Akbar N.H
+      </div>
+      <div>
+        <a href="https://example.com/privacy" class="text-decoration-none me-3">Privacy</a>
+        <a href="/pages/terms-condition-page.html" class="text-decoration-none me-3">Terms</a>
+        <a href="/pages/help-center-browse&resource.html" class="text-decoration-none me-3">Feedback</a>
+        <a href="/pages/help-center-support.html" class="text-decoration-none me-3">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
+  <!-- Feather Icons Replace -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

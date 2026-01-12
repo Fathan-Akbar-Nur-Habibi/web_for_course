@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Course | Geeks</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous" />
+    <link href="https://cdn.materialdesignicons.com/5.4.55/css/materialdesignicons.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/landing-courses.css">
+    <link href="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.css" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container-fluid">
+            <!--logo-->
+            <a class="navbar-brand d-flex align-items-center" href="/pages/homepage.html">
+                <img src="/assets/images/computer_geeks.png" alt="logo" width="90" height="50" class="me-2" />
+            </a>
+
+            <!--Toggler for mobile-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!--Navbar menu-->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <!--left menu-->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <!--Browse-->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="browserDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Browse</a>
+
+                        <ul class="dropdown-menu" aria-labelledby="browseDropdown">
+                            <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Web
+                                    Development</a></li>
+                            <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Design</a></li>
+                            <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Mobile App</a>
+                            </li>
+                            <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">IT Software</a>
+                            </li>
+                            <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Marketing</a>
+                            </li>
+                            <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Music</a></li>
+                            <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Life Style</a>
+                            </li>
+                            <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Business</a>
+                            </li>
+                            <li><a href="/pages/course-category/mostpopular.html" class="dropdown-item">Photography</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!--Landing-->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="landingsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Landings</a>
+                        <ul class="dropdown-menu" aria-labelledby="landingsDropdown">
+                            <li><a href="/pages/landings/landing-courses.html" class="dropdown-item">Courses</a></li>
+                            <li><a href="/pages/landings/course-lead.html" class="dropdown-item">Lead Course</a></li>
+                            <li><a href="/pages/landings/request-access.html" class="dropdown-item">Request Course</a>
+                            </li>
+                            <li><a href="/pages/landings/landing-sass.html" class="dropdown-item">Saas</a></li>
+                        </ul>
+                    </li>
+
+                    <!--Pages-->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Pages </a>
+                        <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                            <li><a href="/pages/course-path.html" class="dropdown-item">Courses</a></li>
+                            <li><a href="/pages/course-single.html" class="dropdown-item">Paths</a></li>
+                            <li><a href="/pages/blog.html" class="dropdown-item">Blog</a></li>
+                            <li><a href="/pages/career.html" class="dropdown-item">Career</a></li>
+                            <li><a href="/pages/coming-soon.html" class="dropdown-item">Specialty</a></li>
+                            <li><a href="/pages/about.html" class="dropdown-item">About</a></li>
+                            <li><a href="/pages/help-center.html" class="dropdown-item">Help Center</a></li>
+                            <li><a href="/pages/pricing.html" class="dropdown-item">Pricing</a></li>
+                            <li><a href="/pages/compare-plan.html" class="dropdown-item">Compare</a></li>
+                            <li><a href="/pages/contact.html" class="dropdown-item">Contact</a></li>
+                        </ul>
+                    </li>
+
+                    <!--Accounts-->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="accountsDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Accounts</a>
+                        <ul class="dropdown-menu" aria-labelledby="accountsDropdown">
+                            <li><a href="/pages/instructor/dashboard-instructor.html"
+                                    class="dropdown-item">Instructors</a></li>
+                            <li><a href="/pages/student/dashboard-student.html" class="dropdown-item">Student</a></li>
+                            <li><a href="/pages/Admin/Admin-Dashboard/overview_dashboard.html"
+                                    class="dropdown-item">Admin</a></li>
+                            <li><a href="/pages/sign-in.html" class="dropdown-item">Sign In</a></li>
+                            <li><a href="/pages/sign-up.html" class="dropdown-item">Sign Out</a></li>
+                            <li><a href="/pages/forget-password.html" class="dropdown-item">Forgot Password</a></li>
+                            <li><a href="/pages/edit-profile.html" class="dropdown-item">Edit Profile</a></li>
+                            <li><a href="/pages/student/account_setting/security.html"
+                                    class="dropdown-item">Security</a></li>
+                            <li><a href="/pages/student/account_setting/social-profile.html"
+                                    class="dropdown-item">Social Profile</a></li>
+                            <li><a href="/pages/student/account_setting/notifications.html"
+                                    class="dropdown-item">Notification</a></li>
+                            <li><a href="/pages/student/account_setting/profile-privacy.html"
+                                    class="dropdown-item">Privacy Settings</a></li>
+                            <li><a href="/pages/student/account_setting/delete-profile.html"
+                                    class="dropdown-item">Delete Profile</a></li>
+                            <li><a href="/pages/student/account_setting/linked-accounts.html"
+                                    class="dropdown-item">Linked Accounts</a></li>
+                        </ul>
+                    </li>
+
+                    <!--...-->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="moreDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">...</a>
+                        <ul class="dropdown-menu" aria-labelledby="moreDropdown">
+                            <li>
+                                <a class="dropdown-item" href="#documentation">
+                                    Documentations
+                                    <p>Browse the all documentations</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="log">
+                                    Changelog V1.04
+                                    <p>See what's new</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!--Right side : search, notification, profile-->
+                <!-- Search form -->
+                <form class="d-flex me-5" action="/search" method="GET">
+                    <input class="form-control me-2 bg-light" type="search" placeholder="Search Something..."
+                        aria-label="Search" name="query" />
+                    <button class="btn btn-primary" type="submit"><i data-feather="search"></i></button>
+                </form>
+                <div class="ms-auto d-flex align-items-center order-lg-3">
+                    <div class="d-flex gap-2 align-items-center">
+                        <a href="/pages/sign-in.html" class="btn btn-dark fw-bold">Sign In</a>
+                        <a href="/pages/sign-up.html" class="btn btn-primary d-none d-md-block fw-bold">Join Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--Page Content-->
+    <div class="py-6 py-md-8 py-lg-10 py-xl-12 hero-section" style="background: url('/assets/images/hero-graphics.jpg') no-repeat, linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #FFFF 100%), rgba(221, 218, 255, 0.3);
+    background-size: cover;
+    background-position: top center;">
+        <div class="container">
+            <!--Hero Section-->
+            <div class="row justify-content-center">
+                <div class="col-xl-7 col-lg-7 col-md-12 text-center">
+                    <h1 class="display-2 fw-bold mb-3 text-primary">
+                        <span class="text-dark px-3 px-md-0">Build Better</span>
+                        <span class="headingTyped text-primary"></span><span class="typed-cursor">|</span>
+                    </h1>
+                    <p class="mb-5 h5 text-dark">
+                        Build skills with courses Join Geeks to watch, play, learn, make, and discover, uscipit esi
+                        viimentum laoreet non et odio.
+                    </p>
+                    <div class="hero-buttons mb-5">
+                        <a href="/pages/compare-plan.html" class="btn btn-primary">View Plans</a>
+                        <a href="/pages/pricing.html" class="btn btn-outline-primary">Try for Free</a>
+                    </div>
+                    <ul class="list-unstyled d-flex justify-content-center hero-features flex-wrap gap-4">
+                        <li class="d-flex align-items-center text-dark fw-semibold lh-11 font-size-md">
+                            <span class="check-icon"><i class="mdi mdi-check"></i></span>
+                            <span>30,000 online courses</span>
+                        </li>
+                        <li class="d-flex align-items-center text-dark fw-semibold lh-1 font-size-md">
+                            <span class="check-icon"><i class="mdi mdi-check"></i></span>
+                            <span>Expert instruction</span>
+                        </li>
+                        <li class="d-flex align-items-center text-dark fw-semibold lh-1 font-size-md">
+                            <span class="check-icon"><i class="mdi mdi-check"></i></span>
+                            <span>Lifetime access</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!--Container-->
+    <!--Features IN-->
+    <div class="bg-white pt-5 pt-md-6 pt-lg-8 pt-xl-10 pb-8 mt-5 mt-lg-6 mt-xl-7">
+        <div class="container">
+            <!-- row -->
+            <div class="row mb-6 justify-content-center">
+                <!-- caption -->
+                <div class="col-lg-8 col-md-12 col-12 text-center">
+                    <span class="text-primary mb-3 d-block text-uppercase font-weight-semi-bold ls-xl">Featured
+                        In</span>
+
+                </div>
+            </div>
+            <!-- row -->
+            <div class="row">
+                <!-- logo -->
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="mb-4 text-center align-middle">
+                        <img src="/assets/images/logo-stripe.jpg" alt="">
+                    </div>
+                </div>
+                <!-- logo -->
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="mb-4 text-center">
+                        <img src="/assets/images/logo-airbnb.jpg" alt="">
+                    </div>
+                </div>
+                <!-- logo -->
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="mb-4 text-center">
+                        <img src="/assets/images/logo-pinterest.jpg" alt="">
+                    </div>
+                </div>
+                <!-- logo -->
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="mb-4 text-center">
+                        <img src="/assets/images/logo-discord.jpg" alt="">
+                    </div>
+                </div>
+                <!-- logo -->
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="mb-4 text-center">
+                        <img src="/assets/images/logo-intercom.jpg" alt="">
+                    </div>
+                </div>
+                <!-- logo -->
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="mb-4 text-center">
+                        <img src="/assets/images/logo-netflix.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Why Learn with Geeks Section -->
+    <section class="py-5 bg-light text-center">
+        <div class="container">
+            <h5 class="text-primary">Why Learn With Geeks</h5>
+            <h2 class="fw-bold text-dark mb-3"> Build Better Skills, Faster</h2>
+            <p class="mb-5">Explore new skills, deepen existing passion, and get lost in creativity. What you find just
+                might surprise and inspire you.</p>
+            <div class="row text-center">
+                <div class="col-12 col-sm-6 col-lg-3 mb-4">
+                    <div class="mb-2">
+                        <i class="bi bi-gear-fill fs-2 text-primary"></i>
+                    </div>
+                    <strong>Learn the latest skills</strong>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum blanditiis, dolorem nisi quam sed
+                        et! Quidem saepe in facere ipsa vel sed, deleniti placeat doloremque soluta quas voluptatibus
+                        corrupti dicta.</p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3 mb-4">
+                    <div class="mb-2">
+                        <i class="bi bi-person-fill fs-2 text-primary"></i>
+                    </div>
+                    <strong>Get ready for a Career</strong>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae aliquid quis tenetur, delectus illo
+                        asperiores et ratione dolorum voluptatum, deleniti adipisci minima corporis expedita eaque
+                        voluptas placeat rerum. Laudantium, repellat.</p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3 ,b-4">
+                    <div class="mb-2">
+                        <i class="bi bi-award-fill fs-2 text-primary"></i>
+                    </div>
+                    <strong>Earn a Certificate</strong>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facere repudiandae omnis reprehenderit,
+                        optio vitae magni nobis accusamus qui eaque nulla temporibus, recusandae mollitia cupiditate,
+                        quasi soluta! Quos numquam quam quia.</p>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3 mb-4">
+                    <div class="mb-2">
+                        <i class="bi bi-people-fill fs-2 text-primary"></i>
+                    </div>
+                    <strong>Upskill your organization</strong>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolore temporibus nihil animi, nesciunt
+                        mollitia voluptatibus perferendis quod. Nulla maxime inventore eveniet distinctio totam, aperiam
+                        ex, ullam dignissimos ea quia consequuntur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Browse Categories Section-->
+
+    <section class="py-5">
+        <div class="container text-center">
+            <h5 class="text-primary">Browse Categories</h5>
+            <h2 class="fw-bold text-dark mb-3">The World's Top Courses</h2>
+            <p class="mb-4">Choose from 32,000 online video courses with new additions published every month.</p>
+        </div>
+
+        <!--Category Buttons -->
+        <div class="mb-4 d-grid gap-2 d-sm-flex justify-content-center">
+            <button class="btn btn-outline-primary category-btn active" data-category="all">All Categories</button>
+            <button class="btn btn-outline-primary category-btn active" data-category="design">Design</button>
+            <button class="btn btn-outline-primary category-btn active" data-category="Javascript">javascript</button>
+            <button class="btn btn-outline-primary category-btn active" data-category="webdev">Web Development</button>
+        </div>
+
+        <!--Cards Container-->
+        <div class="container my-5">
+            <div class="d-flex align-items-center position-relative">
+                <!-- Card Container -->
+                <div id="trendingCarousel" class="d-flex overflow-auto w-100 gap-3">
+                    <!-- Box Template -->
+                    <div class="card" style="min-width: 300px;">
+                        <img src="/assets/images/course-python.jpg" class="card-img-top" alt="Python Course">
+                        <div class="card-body">
+                            <h6 class="card-title">The Python Course: build web application</h6>
+                            <p class="text-muted mb-1">2h 30m · Intermediate</p>
+                            <p class="mb-1">
+                                <i data-feather="star" class="text-warning"></i>
+                                <strong>4.5</strong> (13,245)
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="d-flex align-items-center">
+                                    <img src="/assets/images/avatar-4.jpg" alt="Claire Robertson"
+                                        class="rounded-circle me-2" width="30" height="30">
+                                    <small>Claire Robertson</small>
+                                </div>
+                                <div>
+                                    <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip"
+                                        data-bs-placement="top" title="Add to bookmark"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="card" style="min-width: 300px;">
+                        <img src="/assets/images/course-graphql.jpg" class="card-img-top" alt="GraphQL Course">
+                        <div class="card-body">
+                            <h6 class="card-title">GraphQL: introduction to GraphQL for beginners</h6>
+                            <p class="text-muted mb-1">2h 46m · Advanced</p>
+                            <p class="mb-1">
+                                <i data-feather="star" class="text-warning"></i>
+                                <strong>4.5</strong> (9,300)
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="d-flex align-items-center">
+                                    <img src="/assets/images/avatar-2.jpg" alt="Ted Hawkins" class="rounded-circle me-2"
+                                        width="30" height="30">
+                                    <small>Ted Hawkins</small>
+                                </div>
+                                <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" title="Add to bookmark"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="card" style="min-width: 300px;">
+                        <img src="/assets/images/course-angular.jpg" class="card-img-top" alt="Angular Course">
+                        <div class="card-body">
+                            <h6 class="card-title">Angular - The Complete Guide For Beginner</h6>
+                            <p class="text-muted mb-1">1h 36m · Beginner</p>
+                            <p class="mb-1">
+                                <i data-feather="star" class="text-warning"></i>
+                                <strong>4.5</strong> (8,890)
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="d-flex align-items-center">
+                                    <img src="/assets/images/avatar-3.jpg" alt="Juanita Bell"
+                                        class="rounded-circle me-2" width="30" height="30">
+                                    <small>Juanita Bell</small>
+                                </div>
+                                <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" title="Add to bookmark"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="card" style="min-width: 300px;">
+                        <img src="/assets/images/course-python.jpg" class="card-img-top" alt="Python Course">
+                        <div class="card-body">
+                            <h6 class="card-title">The Python Course: build web application</h6>
+                            <p class="text-muted mb-1">2h 30m · Intermediate</p>
+                            <p class="mb-1">
+                                <i data-feather="star" class="text-warning"></i>
+                                <strong>4.5</strong> (13,245)
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="d-flex align-items-center">
+                                    <img src="/assets/images/avatar-4.jpg" alt="Claire Robertson"
+                                        class="rounded-circle me-2" width="30" height="30">
+                                    <small>Claire Robertson</small>
+                                </div>
+                                <i data-feather="bookmark" class="text-secondary" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" title="Add to bookmark"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!--World class Instructor Section-->
+    <div class="py-8 py-lg-16 bg-light">
+        <div class="container">
+            <div class="row mb-8 justify-content-center">
+                <!--Caption-->
+                <div class="col-lg-8 col-md-12 col-12 text-center">
+                    <span class="text-primary mb-3 d-block text-uppercase font-weight-semi-bold ls-x1"><strong>World
+                            Class Instructors</strong></span>
+                    <h2 class="mb-2 display-4 font-weight-bold"><strong>Taught by Industry Experts</strong></h2>
+                    <p class="lead">Geeks teachers are icons, experts, and industry rock stars excited to share their
+                        experience, wisdom, and trusted tools with you.</p>
+                </div>
+            </div>
+
+            <!--row card 1-->
+            <div class="row">
+                <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+                    <!--Card-->
+                    <div class="card mb-4 card-hover">
+                        <!--img-->
+                        <div class="card-img-top">
+                            <img src="/assets/images/instructor-img-1.jpg" alt="" class="rounded-top img-fluid">
+                        </div>
+                        <!--Card body-->
+                        <div class="card-body">
+                            <h3 class="mb-0 font-weight-semi-bold"><a href="#"
+                                    class="text-inherit text-decoration-none">Mary Robertson</a>
+                            </h3>
+                            <p class="mb-3">Professional Web Developer</p>
+                            <div class="lh-1 d-flex justify-content-between">
+                                <div class="lh-1 d-flex justify-content-between">
+                                    <div>
+                                        <span class="font-size-xs">
+                                            <i class="mdi mdi-star text-warning"></i>
+                                            <span class="text-warning">4.5</span>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="font-size-xs text-muted"><span class="text-dark">9,692</span>
+                                        Students</span>
+                                </div>
+                                <div>
+                                    <span class="font-size-xs text-muted"><span class="text-dark">3</span> Course</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--row for card 2-->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+                    <!--Card-->
+                    <div class="card mb-4 card-hover">
+                        <!--img-->
+                        <div class="card-img-top">
+                            <img src="/assets/images/instructor-img-2.jpg" alt="" class="rounded-top img-fluid">
+                        </div>
+                        <!--Card body-->
+                        <div class="card-body">
+                            <h3 class="mb-0 font-weight-semi-bold"><a href="#"
+                                    class="text-inherit text-decoration-none">Esther Howard</a>
+                            </h3>
+                            <p class="mb-3">Developer of Bootcamp</p>
+                            <div class="lh-1 d-flex justify-content-between">
+                                <div class="lh-1 d-flex justify-content-between">
+                                    <div>
+                                        <span class="font-size-xs">
+                                            <i class="mdi mdi-star text-warning"></i>
+                                            <span class="text-warning">4.5</span>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="font-size-xs text-muted"><span class="text-dark">9,692</span>
+                                        Students</span>
+                                </div>
+                                <div>
+                                    <span class="font-size-xs text-muted"><span class="text-dark">3</span> Course</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--row for card 3-->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+                    <!--Card-->
+                    <div class="card mb-4 card-hover">
+                        <!--img-->
+                        <div class="card-img-top">
+                            <img src="/assets/images/instructor-img-3.jpg" alt="" class="rounded-top img-fluid">
+                        </div>
+                        <!--Card body-->
+                        <div class="card-body">
+                            <h3 class="mb-0 font-weight-semi-bold"><a href="#"
+                                    class="text-inherit text-decoration-none">Ross Johnson</a>
+                            </h3>
+                            <p class="mb-3">Engineering Architect</p>
+                            <div class="lh-1 d-flex justify-content-between">
+                                <div class="lh-1 d-flex justify-content-between">
+                                    <div>
+                                        <span class="font-size-xs">
+                                            <i class="mdi mdi-star text-warning"></i>
+                                            <span class="text-warning">4.5</span>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="font-size-xs text-muted"><span class="text-dark">9,692</span>
+                                        Students</span>
+                                </div>
+                                <div>
+                                    <span class="font-size-xs text-muted"><span class="text-dark">3</span> Course</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--row for card 4-->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+                    <!--Card-->
+                    <div class="card mb-4 card-hover">
+                        <!--img-->
+                        <div class="card-img-top-center">
+                            <img src="/assets/images/instructor-img-4.jpg" alt="" class="rounded-top img-fluid">
+                        </div>
+                        <!--Card body-->
+                        <div class="card-body">
+                            <h3 class="mb-0 font-weight-semi-bold"><a href="#"
+                                    class="text-inherit text-decoration-none">James Davies</a>
+                            </h3>
+                            <p class="mb-3">Web Developer and Designer</p>
+                            <div class="lh-1 d-flex justify-content-between">
+                                <div class="lh-1 d-flex justify-content-between">
+                                    <div>
+                                        <span class="font-size-xs">
+                                            <i class="mdi mdi-star text-warning"></i>
+                                            <span class="text-warning">4.5</span>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <span class="font-size-xs text-muted"><span class="text-dark">9,692</span>
+                                        Students</span>
+                                </div>
+                                <div>
+                                    <span class="font-size-xs text-muted"><span class="text-dark">3</span> Course</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- btn -->
+                <div class="col-md-12 mt-3 text-center">
+                    <a href="/pages/sign-in.html" class="btn btn-primary"> See All Instructors </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!--Become Instructor-->
+    <div class="py-8 py-lg-16 bg-light">
+        <div class="container">
+
+            <div class="row mb-4 justify-content-center">
+                <div class="col-lg-11 col-md-12">
+                    <div class="row align-items-center">
+                        <div class="col-md-12 col-12 mb-4">
+                            <!-- avatar group -->
+                            <div class="avatar-group mr-5">
+                                <!-- avatar -->
+                                <span class="avatar avatar-lg ">
+                                    <img alt="avatar" src="/assets/images/avatar-1.jpg" class="rounded-circle mt-5"
+                                        width="60" height="60">
+                                </span>
+                                <!-- avatar -->
+                                <span class="avatar avatar-lg ">
+                                    <img alt="avatar" src="/assets/images/avatar-2.jpg" class="rounded-circle mt-5"
+                                        width="60" height="60">
+                                </span>
+                                <!-- avatar -->
+                                <span class="avatar avatar-lg ">
+                                    <img alt="avatar" src="/assets/images/avatar-3.jpg" class="rounded-circle mt-5"
+                                        width="60" height="60">
+                                </span>
+                                <!-- avatar -->
+                                <span class="avatar avatar-lg ">
+                                    <img alt="avatar" src="/assets/images/avatar-4.jpg" class="rounded-circle mt-5"
+                                        width="60" height="60">
+                                </span>
+                                <!-- avatar -->
+                                <span class="avatar avatar-lg"
+                                    style="background-color: red; border-radius: 50%; padding: 10px; color: white;">
+                                    <span class="font-weight-bold">1M+</span>
+                                </span>
+                            </div>
+                        </div>
+                        <!-- heading -->
+                        <div class="col-lg-4 col-md-5 col-12 mb-6">
+                            <h1 class="display-3 font-weight-bold">Become an Instructor</h1>
+                        </div>
+                        <div class="offset-lg-1 col-lg-6 col-md-7 col-12 mb-6">
+                            <!-- para -->
+                            <p class="lead">Top instructors from around the world teach millions of students on Geeks.
+                                We provide the
+                                tools and skills to teach what you love</p>
+                        </div>
+                    </div>
+                    <!-- row -->
+                    <div class="row">
+                        <div class="col-lg-4 col-md-4 col-12 mb-3">
+                            <!-- text -->
+                            <h3 class="font-weight-semi-bold mb-2">Earn money</h3>
+                            <p class="font-size-md">Earn money every time a student purchases your course. Get paid
+                                monthly through
+                                <span class="text-dark">Paypal </span>or <span class="text-dark">Payoneer</span>.
+                            </p>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-12 mb-3">
+                            <!-- text -->
+                            <h3 class="font-weight-semi-bold mb-2">Inspire students</h3>
+                            <p class="font-size-md">Help people learn new skills, advance their careers, and explore
+                                their hobbies by
+                                sharing your
+                                knowledge.</p>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-12 mb-3">
+                            <!-- text -->
+                            <h3 class="font-weight-semi-bold mb-2">Join our community</h3>
+                            <p class="font-size-md">Take advantage of our active community of instructors to help you
+                                through your
+                                course creation process.
+                            </p>
+                        </div>
+                        <!-- btn -->
+                        <div class="col-md-12 mt-3 mb-5">
+                            <a href="/pages/sign-in.html" class="btn btn-primary"> Start Teaching Today</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--Testimonials 1-->
+    <div class="container py-5">
+        <!--Section Title-->
+        <div class="text-center mb-4">
+            <h5 class="text-primary">TESTIMONIALS</h5>
+            <h2 class="mb-2 display-4 font-weight-bold"><strong>Dont't Just Take Our Word For It</strong></h2>
+            <p class="text-muted">12+ million people are already learning on Geeks </p>
+        </div>
+
+        <!--Testimonials-->
+        <div class="row g-4">
+            <!--Testimonials 1-->
+            <div class="col-md-4">
+                <div class="bg-light p-4 h-100 rounded shadow-sm">
+                    <!--Stars-->
+                    <div class="mb-2">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                    </div>
+
+                    <!--Testimonial Text-->
+                    <p class="testimonial-text"> " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi
+                        tempora
+                        incidunt cumque, saepe laboriosam obcaecati nisi fuga at assumenda quibusdam, sunt vero
+                        accusantium corrupti sapiente architecto harum. Minus, quam ipsa? "</p>
+                    <!--user info-->
+                    <div class="d-flex align-items-center mt-4">
+                        <img src="/assets/images/avatar-6.jpg" class="rounded-circle me-3" width="50" height="50"
+                            alt="Barry Watson">
+                        <div>
+                            <h6 class="mb-0 fw-bold"> Jennie </h6>
+                            <small class="text-muted">Web Developer, UK</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--Testimonials 2-->
+            <div class="col-md-4">
+                <div class="bg-light p-4 h-100 rounded shadow-sm">
+                    <!--Stars-->
+                    <div class="mb-2">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                    </div>
+
+                    <!--Testimonial Text-->
+                    <p class="testimonial-text"> " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi
+                        tempora
+                        incidunt cumque, saepe laboriosam obcaecati nisi fuga at assumenda quibusdam, sunt vero
+                        accusantium corrupti sapiente architecto harum. Minus, quam ipsa? "</p>
+                    <!--user info-->
+                    <div class="d-flex align-items-center mt-4">
+                        <img src="/assets/images/avatar-3.jpg" class="rounded-circle me-3" width="50" height="50"
+                            alt="Barry Watson">
+                        <div>
+                            <h6 class="mb-0 fw-bold"> Barry Watson</h6>
+                            <small class="text-muted">Web Developer, UK</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--Testimonials 3-->
+            <div class="col-md-4">
+                <div class="bg-light p-4 h-100 rounded shadow-sm">
+                    <!--Stars-->
+                    <div class="mb-2">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                    </div>
+
+                    <!--Testimonial Text-->
+                    <p class="testimonial-text"> " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi
+                        tempora
+                        incidunt cumque, saepe laboriosam obcaecati nisi fuga at assumenda quibusdam, sunt vero
+                        accusantium corrupti sapiente architecto harum. Minus, quam ipsa? "</p>
+                    <!--user info-->
+                    <div class="d-flex align-items-center mt-4">
+                        <img src="/assets/images/avatar-5.jpg" class="rounded-circle me-3" width="50" height="50"
+                            alt="Barry Watson">
+                        <div>
+                            <h6 class="mb-0 fw-bold"> Jean Watson</h6>
+                            <small class="text-muted">Web Developer, UK</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--Join More Than 1 Million-->
+    <div class="py-8 py-lg-12"
+        style="background: linear-gradient(rgba(10, 20, 60, 0.9), rgba(243, 153, 153, 0.9)), url('/assets/images/hero-graphics.jpg') no-repeat center top; background-size: cover;">
+        <!-- ✅ Improvement 1: Add dark blue gradient -->
+        <!-- ✅ Fix 2: Remove class 'bg-white' -->
+
+        <div class="container-lg"> <!-- ✅ Improvement 3: Use container-lg for a more ideal horizontal width -->
+            <!-- row -->
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-9 col-12">
+                    <!-- heading -->
+                    <h2 class="display-4 text-white fw-bold">Join More Than 1 Million Learners Worldwide</h2>
+                    <!-- ✅ Improvement 4: Change text-black to text-white to contrast with the blue background -->
+                    <p class="lead text-white px-lg-6 mb-5">Effective Learning Starts with Assessment. Learning a new
+                        skill is hard work—Signal makes it easier.</p>
+                    <!-- ✅ Improvement 5: Reduce horizontal padding px-lg-12 → px-lg-6 to make it more narrow and comfortable -->
+
+                    <!-- button -->
+                    <div class="d-grid gap-4 d-md-block mb-5">
+                        <a href="../sign-up.html" class="btn btn-primary mb-3 mb-md-0">Start Learning for Free</a>
+                        <a href="../sign-up.html" class="btn btn-info">Geeks for Business</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="pt-lg-10 pt-5 footer bg-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-12">
+                    <!-- about company -->
+                    <div class="mb-4">
+                        <img src="/assets/images/computer_geeks.png" alt="" width="150" height="80">
+                        <div class="mt-4">
+                            <p>Geek is feature-rich components and beautifully Bootstrap UI Kit for developers, built
+                                with bootstrap responsive framework.</p>
+                            <!-- social media -->
+                            <div class="font-size-md mt-4">
+                                <a href="#!" class="mdi mdi-facebook text-muted mr-2"></a>
+                                <a href="#!" class="mdi mdi-twitter text-muted mr-2"></a>
+                                <a href="#!" class="mdi mdi-instagram text-muted "></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="offset-lg-1 col-lg-2 col-md-3 col-6">
+                    <div class="mb-4">
+                        <!-- list -->
+                        <h3 class="font-weight-bold mb-3">Company</h3>
+                        <ul class="list-unstyled nav nav-footer flex-column nav-x-0">
+                            <li><a href="/pages/about.html" class="nav-link">About</a></li>
+                            <li><a href="/pages/pricing.html" class="nav-link">Pricing</a></li>
+                            <li><a href="/pages/blog.html" class="nav-link">Blog</a></li>
+                            <li><a href="/pages/career.html" class="nav-link">Careers</a></li>
+                            <li><a href="/pages/contact.html" class="nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <div class="mb-4">
+                        <!-- list -->
+                        <h3 class="font-weight-bold mb-3">Support</h3>
+                        <ul class="list-unstyled nav nav-footer flex-column nav-x-0">
+                            <li><a href="/pages/help-center.html" class="nav-link">Help and Support</a></li>
+                            <li><a href="/pages/career.html" class="nav-link">Become Instructor</a></li>
+                            <li><a href="/pages/help-center-browse&resource.html" class="nav-link">Get the app</a></li>
+                            <li><a href="/pages/help-center-faq.html" class="nav-link">FAQ’s</a></li>
+                            <li><a href="/pages/course-category/mostpopular.html" class="nav-link">Tutorial</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <!-- contact info -->
+                    <div class="mb-4">
+                        <h3 class="font-weight-bold mb-3">Get in touch</h3>
+                        <p>339 McDermott Points Hettingerhaven, NV 15283</p>
+                        <p class="mb-1">Email: <a href="#">support@computerGeeks.com</a></p>
+                        <p>Phone: <span class="text-dark font-weight-semi-bold">(000) 123 456 789</span></p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Footer-->
+    <footer class="bg-light py-3 mt-5">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <div class="mb-2 mb-md-0 text-muted">
+                © 2025. Create: Fathan Akbar N.H
+            </div>
+            <div>
+                <a href="https://example.com/privacy" class="text-decoration-none me-3">Privacy</a>
+                <a href="https://example.com/terms" class="text-decoration-none me-3">Terms</a>
+                <a href="https://example.com/feedback" class="text-decoration-none me-3">Feedback</a>
+                <a href="https://example.com/Support" class="text-decoration-none me-3">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+    <script src="assets/js/landing-courses.js"></script>
+</body>
+
+</html>
